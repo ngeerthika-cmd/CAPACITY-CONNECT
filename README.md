@@ -57,7 +57,7 @@ npm run dev
 
 ### 5. Open the website
 
-[http://localhost:3000](http://localhost:3000)
+https://capacity-connect-hss0.onrender.com
 
 ## How to Use
 
