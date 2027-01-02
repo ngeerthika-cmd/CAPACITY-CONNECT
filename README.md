@@ -83,4 +83,4 @@ https://capacity-connect-hss0.onrender.com
 - **Project Name:** Capacity Connect
 - **Problem Statement ID:** SIH26075
 - **Organization:** Ministry of Earth Sciences (MoES)
-- **Project Type:** Digital Capacity Building and Learning Management Portal    idha paste panlam la
+- **Project Type:** Digital Capacity Building and Learning Management Portal
